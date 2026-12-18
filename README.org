@@ -4,6 +4,6 @@ A modularization framework for Common Lisp
 
 |---------+------------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/modularize.git |
-| commit  | d1cd058                                        |
+| commit  | 7d9311d                                        |
 | systems | modularize                                     |
 |---------+------------------------------------------------| 
